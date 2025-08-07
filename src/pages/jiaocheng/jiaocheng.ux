@@ -1,0 +1,164 @@
+<template>
+  <div class="page download-page" @swipe="toHomePage">
+    <div class="header column center">
+      <text class="a">教程</text>
+    </div>
+    <div class="header column center">
+      <text class="b">步骤过程</text>
+    </div>
+    
+    <div class="description footer column center">
+      
+      <text class="d">注意：请遵守“三不占”原则：不诚不占，不义不占，不疑不占</text>
+        <text class="d">1.找一安静房间老老实实坐下来，态度端正地先净手。</text>
+        <text class="d">2.要算什么你一定要想清楚，然后将意念高度集中，默想，使劲默想，心诚则灵。</text>
+        <text class="d">3.依次点击自上而下初爻，二爻，三爻，四爻，五爻，六爻。</text>
+        <text class="d">4.最后确认，得到的卦象就是结果，卦象的解读可以去使用@Tseleung的《64卦》小程序解读。</text>
+     
+    </div>
+    <div class="header column center">
+      <text class="b">原理（铜钱占法）</text>
+    </div>
+    <div class="description footer column center">
+      
+        
+        <text class="d">1.准备三枚硬币，设一面为正一面为反。正面为阳，记作“3”；背面为阴，记作“2”</text>
+        <text class="d">2.抛硬币，得到三面的正反结果，将正面反面的值相加得到6,7,8,9四个数</text>
+        <text class="d">3.以上的9为老阳，7为少阳，8为少阴，6为老阴</text>
+        <text class="d">4.那么6和9，为老阴和老阳，在实际中会相互变化。在一定条件下，老阳可以变成阴卦，老阴可以变成阳卦。</text>
+        <text class="d">5.最后根据投六次硬币的结果，分别得到六爻，来获得一个卦象</text>
+        
+
+    </div>
+    <div class="header column center">
+      <text class="b"></text>
+    </div>
+   
+    <div class="header column center">
+      <text class="b">赞赏码</text>
+    </div>
+    <div class="description footer column center">
+      <text class="d">如果你觉得这个项目很有趣，十分喜欢，那么欢迎打赏，感谢大家的一切支持，鼓舞我继续开发下去。</text> 
+      
+        <image class="icon2" src="/common/icon/wx.png"></image>
+        
+      </div>
+    </div>
+  
+</template>
+
+<style> 
+
+.description {
+    background-color:rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    margin: 0 auto; /* Center align */
+    width: fit-content;
+    display: inline-block;
+
+  }
+  .icon {
+  width: 100%;
+  flex: 50%;
+  
+}
+.download-page {
+  display: flex;
+  flex-direction: column;
+  
+  height: 100%;
+  position: absolute;
+  width: 100%;
+}
+  text {
+  color: #ffffff;
+}
+
+.column {              /* 竖直 */
+  flex-direction: column;
+}
+
+.row {                /* 水平 */
+  flex-direction: row;
+}
+.info {               /* 一块区域 */
+  width: 272px;
+  margin-top: 0px;
+}
+.center {
+  align-items: center;
+  justify-content: center;
+}
+.header{
+  margin-top: 10px;
+}
+.page {                 /* 页面大小 */
+  padding: 20px;
+  background-color: #000000;
+  width: 383px;
+  height: 480px;
+}
+.body {
+  margin-top: 10px;
+  margin-left: 15px;
+}
+.footer {
+  margin-top: 10px;
+  
+}
+.icon2 {
+  width: 256px;
+  flex: auto;
+  margin-top: 10px;
+  margin-left: 0px;
+}
+.icon {
+  width: 100%;
+  flex: auto;
+  margin-top: 10px;
+  margin-left: 0px;
+}
+.a{
+  font-size: 50px;
+}
+.b{
+  font-size: 35px;
+  color: #ffffff;
+ 
+}
+.c{
+  font-size: 30px;
+  color: #999999;
+  margin-left: 30px;
+}
+.d{
+  font-size: 40px;
+  color: #adadad;
+  margin-top: 10px;
+}
+.e{
+  font-size: 20px;
+  color: #ffffff;
+  margin-left: 10px;
+}
+
+</style>
+
+
+<script>
+  // 导入模块
+  import router from '@system.router'
+
+  export default {
+    toHomePage(eve) {
+      if (eve.direction === 'right') {
+        router.back()
+    }
+    
+    }
+  }
+</script>
+

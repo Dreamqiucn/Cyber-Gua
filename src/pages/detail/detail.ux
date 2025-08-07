@@ -1,0 +1,857 @@
+<template>
+        <div class="demo-page" @swipe="toHomePage">
+          <div class="guab">
+            <text if="gua6 === 7" class="name">——————</text>
+            <text elif="gua6 === 9" class="name">——————</text>
+            <text elif="gua6 === 6" class="name">——      ——</text>
+            <text elif="gua6 === 8" class="name">——      ——</text>
+          </div>
+          <div class="guaa">
+            <text if="gua5 === 7" class="name">——————</text>
+            <text elif="gua5 === 9" class="name">——————</text>
+            <text elif="gua5 === 6" class="name">——      ——</text>
+            <text elif="gua5 === 8" class="name">——      ——</text>
+          </div>
+          <div class="guaa">
+            <text if="gua4 === 7" class="name">——————</text>
+            <text elif="gua4 === 9" class="name">——————</text>
+            <text elif="gua4 === 6" class="name">——      ——</text>
+            <text elif="gua4 === 8" class="name">——      ——</text>
+          </div>
+          <div class="guaa">
+            <text if="gua3 === 7" class="name">——————</text>
+            <text elif="gua3 === 9" class="name">——————</text>
+            <text elif="gua3 === 6" class="name">——      ——</text>
+            <text elif="gua3 === 8" class="name">——      ——</text>
+          </div>
+          <div class="guaa">
+            <text if="gua2 === 7" class="name">——————</text>
+            <text elif="gua2 === 9" class="name">——————</text>
+            <text elif="gua2 === 6" class="name">——      ——</text>
+            <text elif="gua2 === 8" class="name">——      ——</text>
+          </div>
+          <div class="guaa">
+            <text if="gua1 === 7" class="name">——————</text>
+            <text elif="gua1 === 9" class="name">——————</text>
+            <text elif="gua1 === 6" class="name">——      ——</text>
+            <text elif="gua1 === 8" class="name">——      ——</text>
+          </div>
+          
+<div class="guaa">
+      <text if="gua6 === 7" class="name">六爻：阳卦</text>
+      <text elif="gua6 === 9" class="name">六爻：老阳</text>
+      <text elif="gua6 === 6" class="name">六爻：老阴</text>
+      <text elif="gua6 === 8" class="name">六爻：阴卦</text>
+    </div>
+    <div class="guaa">
+      <text if="gua5 === 7" class="name">五爻：阳卦</text>
+      <text elif="gua5 === 9" class="name">五爻：老阳</text>
+      <text elif="gua5 === 6" class="name">五爻：老阴</text>
+      <text elif="gua5 === 8" class="name">五爻：阴卦</text>
+    </div>
+    <div class="guaa">
+      <text if="gua4 === 7" class="name">四爻：阳卦</text>
+      <text elif="gua4 === 9" class="name">四爻：老阳</text>
+      <text elif="gua4 === 6" class="name">四爻：老阴</text>
+      <text elif="gua4 === 8" class="name">四爻：阴卦</text>
+    </div>
+    <div class="guaa">
+      <text if="gua3 === 7" class="name">三爻：阳卦</text>
+      <text elif="gua3 === 9" class="name">三爻：老阳</text>
+      <text elif="gua3 === 6" class="name">三爻：老阴</text>
+      <text elif="gua3 === 8" class="name">三爻：阴卦</text>
+    </div>
+    <div class="guaa">
+      <text if="gua2 === 7" class="name">二爻：阳卦</text>
+      <text elif="gua2 === 9" class="name">二爻：老阳</text>
+      <text elif="gua2 === 6" class="name">二爻：老阴</text>
+      <text elif="gua2 === 8" class="name">二爻：阴卦</text>
+    </div>
+    <div class="guaa">
+      <text if="gua1 === 7" class="name">初爻：阳卦</text>
+      <text elif="gua1 === 9" class="name">初爻：老阳</text>
+      <text elif="gua1 === 6" class="name">初爻：老阴</text>
+      <text elif="gua1 === 8" class="name">初爻：阴卦</text>
+    </div>
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+           "乾宫 本宫 乾为天"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 五世 泽天夬"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "乾宫 归魂 火天大有"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 四世 雷天大壮"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 一世 风天小畜"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 游魂 水天需"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 二世 山天大畜"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 三世 地天泰"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 五世 天泽履"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "兑宫 本宫 兑为泽"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 四世 火泽睽"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "兑宫 归魂 雷泽归妹"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 游魂 风泽中孚"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 一世 水泽节"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 三世 山泽损"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 二世 地泽临"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "离宫 归魂 天火同人"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 四世 泽火革"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "离宫 本宫 离为火"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 五世 雷火丰"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 二世 风火家人"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 三世 水火既济"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "艮宫 一世 山火贲"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 游魂 地火明夷"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 四世 天雷无妄"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "震宫 归魂 泽雷随"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 五世 火雷噬嗑"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "震宫 本宫 震为雷"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 三世 风雷益"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坎宫 二世 水雷屯"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "巽宫 游魂 山雷颐"
+          </text>
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 7 || this.gua1 === 9)"
+          >
+            "坤宫 一世 地雷复"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "乾宫 一世 天风姤"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "震宫 游魂 泽风大过"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "离宫 二世 火风鼎"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "震宫 三世 雷风恒"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "巽宫 本宫 巽为风"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "震宫 五世 水风井"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "巽宫 归魂 山风蛊"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "震宫 四世 地风升"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "离宫 游魂 天水讼"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "兑宫 一世 泽水困"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "离宫 三世 火水未济"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "震宫 二世 雷水解"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "离宫 五世 风水涣"
+          </text>
+
+          <text
+            if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "坎宫 本宫 坎为水"
+          </text>
+
+          <text
+            if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+          >
+            "离宫 四世 山水蒙"
+    </text>
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 7 || this.gua2 === 9) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "坎宫 归魂 地水师"
+    </text>
+
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "乾宫 二世 天山遁"
+    </text>
+
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "兑宫 三世 泽山咸"
+    </text>
+
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "离宫 一世 火山旅"
+    </text>
+
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "兑宫 游魂 雷山小过"
+    </text>
+
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "艮宫 归魂 风山渐"
+    </text>
+
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "兑宫 四世 水山蹇"
+    </text>
+
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "艮宫 本宫 艮为山"
+    </text>
+
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 7 || this.gua3 === 9) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "兑宫 五世 地山谦"
+    </text>
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "乾宫 三世 天地否 "
+    </text>
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "兑宫 二世 泽地萃"
+    </text>
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "乾宫 游魂 火地晋"
+    </text>
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 7 || this.gua4 === 9) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "震宫 一世 雷地豫"
+    </text>
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "乾宫 四世 风地观"
+    </text>
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 7 || this.gua5 === 9) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "坤宫 归魂 水地比"
+    </text>
+    <text
+      if="(this.gua6 === 7 || this.gua6 === 9) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "乾宫 五世 山地剥"
+    </text>
+    <text
+      if="(this.gua6 === 6 || this.gua6 === 8) &&
+      (this.gua5 === 6 || this.gua5 === 8) &&
+      (this.gua4 === 6 || this.gua4 === 8) &&
+      (this.gua3 === 6 || this.gua3 === 8) &&
+      (this.gua2 === 6 || this.gua2 === 8) &&
+      (this.gua1 === 6 || this.gua1 === 8)"
+    >
+      "坤宫 本宫 坤为地"
+    </text>
+  </div>
+</template>
+
+<script>
+import storage from "@system.storage"
+import router from "@system.router"
+
+export default {
+  public: {
+    gua6: 0,
+    gua5: 0,
+    gua4: 0,
+    gua3: 0,
+    gua2: 0,
+    gua1: 0,
+
+    name: ""
+  },
+  toHomePage(eve) {
+    if (eve.direction === "right") {
+      router.back()
+    }
+  },
+  onInit() {
+    storage.get({
+      key: "gua6",
+      success: (gua11) => {
+        this.gua6 = Number(gua11) // 转换为数字
+      }
+    })
+    storage.get({
+      key: "gua5",
+      success: (gua22) => {
+        this.gua5 = Number(gua22)
+      }
+    })
+    storage.get({
+      key: "gua4",
+      success: (gua33) => {
+        this.gua4 = Number(gua33)
+      }
+    })
+    storage.get({
+      key: "gua3",
+      success: (gua44) => {
+        this.gua3 = Number(gua44)
+      }
+    })
+    storage.get({
+      key: "gua2",
+      success: (gua55) => {
+        this.gua2 = Number(gua55)
+      }
+    })
+    storage.get({
+      key: "gua1",
+      success: (gua66) => {
+        this.gua1 = Number(gua66)
+      }
+    })
+  }
+}
+</script>
+<style>
+.demo-page {
+  background-color: #000000;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+}
+.guaa {
+  justify-content: center;
+ 
+}
+.guab {
+  justify-content: center;
+  margin-top: 150px;
+}
+.name {
+  font-size: 50%;
+  color: #ffffff;
+  text-align: center;
+}
+text {
+  font-size: 50%;
+  color: #ffffff;
+}
+</style>

@@ -1,0 +1,431 @@
+<template>
+  <div class="demo-page">
+    <div class="ap">
+      <text class="title">赛博算卦</text>
+      <text class="b" onclick="replace2">教程</text>
+    </div>
+
+    <!-- 点击跳转详情页 -->
+
+    <div class="btn-group">
+      <text if="gua1 == 6" class="name">初爻：老阴</text>
+      <text if="gua1 == 7" class="name">初爻：阳卦</text>
+      <text if="gua1 == 8" class="name">初爻：阴卦</text>
+      <text if="gua1 == 9" class="name">初爻：老阳</text>
+      <input if="gua1 == 0" class="btn" type="button" value="初爻" onclick="go1" />
+    </div>
+    <div class="btn-group">
+      <text if="gua2 == 6" class="name">二爻：老阴</text>
+      <text if="gua2 == 7" class="name">二爻：阳卦</text>
+      <text if="gua2 == 8" class="name">二爻：阴卦</text>
+      <text if="gua2 == 9" class="name">二爻：老阳</text>
+      <input if="gua2 == 0" class="btn" type="button" value="二爻" onclick="go2" />
+    </div>
+    <div class="btn-group">
+      <text if="gua3 == 6" class="name">三爻：老阴</text>
+      <text if="gua3 == 7" class="name">三爻：阳卦</text>
+      <text if="gua3 == 8" class="name">三爻：阴卦</text>
+      <text if="gua3 == 9" class="name">三爻：老阳</text>
+      <input if="gua3 == 0" class="btn" type="button" value="三爻" onclick="go3" />
+    </div>
+    <div class="btn-group">
+      <text if="gua4 == 6" class="name">四爻：老阴</text>
+      <text if="gua4 == 7" class="name">四爻：阳卦</text>
+      <text if="gua4 == 8" class="name">四爻：阴卦</text>
+      <text if="gua4 == 9" class="name">四爻：老阳</text>
+      <input if="gua4 == 0" class="btn" type="button" value="四爻" onclick="go4" />
+    </div>
+    <div class="btn-group">
+      <text if="gua5 == 6" class="name">五爻：老阴</text>
+      <text if="gua5 == 7" class="name">五爻：阳卦</text>
+      <text if="gua5 == 8" class="name">五爻：阴卦</text>
+      <text if="gua5 == 9" class="name">五爻：老阳</text>
+      <input if="gua5 == 0" class="btn" type="button" value="五爻" onclick="go5" />
+    </div>
+    <div class="btn-group">
+      <text if="gua6 == 6" class="name">六爻：老阴</text>
+      <text if="gua6 == 7" class="name">六爻：阳卦</text>
+      <text if="gua6 == 8" class="name">六爻：阴卦</text>
+      <text if="gua6 == 9" class="name">六爻：老阳</text>
+      <input if="gua6 == 0" class="btn" type="button" value="六爻" onclick="go6" />
+    </div>
+    <input class="btn1" type="button" value="确定" onclick="replace1" />
+
+    <text class="c" onclick="replace3">关于</text>
+  </div>
+</template>
+
+<script>
+import router from "@system.router"
+import configuration from "@system.configuration"
+import storage from "@system.storage"
+export default {
+  // 页面级组件的数据模型，影响传入数据的覆盖机制：private内定义的属性不允许被覆盖
+  public: {
+    gua1: 0,
+    gua2: 0,
+    gua3: 0,
+    gua4: 0,
+    gua5: 0,
+    gua6: 0
+  },
+  replace2() {
+    router.push({
+      uri: "/pages/jiaocheng"
+    })
+  },
+  replace3() {
+    router.push({
+      uri: "/pages/about"
+    })
+  },
+  replace1() {
+    if (
+      this.gua1 !== 0 &&
+      this.gua2 !== 0 &&
+      this.gua3 !== 0 &&
+      this.gua4 !== 0 &&
+      this.gua5 !== 0 &&
+      this.gua6 !== 0
+    ) {
+      router.push({
+        uri: "/pages/detail"
+      })
+    }
+  },
+  go1() {
+    if (this.gua1 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua1 = this.gua1 + 2
+          break
+        case 2:
+          this.gua1 = this.gua1 + 3
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua1 = this.gua1 + 2
+          break
+        case 2:
+          this.gua1 = this.gua1 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua1 = this.gua1 + 2
+          break
+        case 2:
+          this.gua1 = this.gua1 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua1",
+        success: (resca) => {
+          resca ? parseInt(resca, 10) : 0
+          storage.set({
+            key: "gua1",
+            value: this.gua1.toString()
+          })
+        }
+      })
+    } else {
+      this.gua1 = this.gua1 + 0
+    }
+  },
+  go2() {
+    if (this.gua2 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua2 = this.gua2 + 2
+          break
+        case 2:
+          this.gua2 = this.gua2 + 3
+
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua2 = this.gua2 + 2
+          break
+        case 2:
+          this.gua2 = this.gua2 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua2 = this.gua2 + 2
+          break
+        case 2:
+          this.gua2 = this.gua2 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua2",
+        success: (rescb) => {
+          rescb ? parseInt(rescb, 10) : 0
+          storage.set({
+            key: "gua2",
+            value: this.gua2.toString()
+          })
+        }
+      })
+    }
+  },
+  go3() {
+    if (this.gua3 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua3 = this.gua3 + 2
+          break
+        case 2:
+          this.gua3 = this.gua3 + 3
+
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua3 = this.gua3 + 2
+          break
+        case 2:
+          this.gua3 = this.gua3 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua3 = this.gua3 + 2
+          break
+        case 2:
+          this.gua3 = this.gua3 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua3",
+        success: (rescc) => {
+          rescc ? parseInt(rescc, 10) : 0
+          storage.set({
+            key: "gua3",
+            value: this.gua3.toString()
+          })
+        }
+      })
+    }
+  },
+  go4() {
+    if (this.gua4 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua4 = this.gua4 + 2
+          break
+        case 2:
+          this.gua4 = this.gua4 + 3
+
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua4 = this.gua4 + 2
+          break
+        case 2:
+          this.gua4 = this.gua4 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua4 = this.gua4 + 2
+          break
+        case 2:
+          this.gua4 = this.gua4 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua4",
+        success: (rescd) => {
+          rescd ? parseInt(rescd, 10) : 0
+          storage.set({
+            key: "gua4",
+            value: this.gua4.toString()
+          })
+        }
+      })
+    }
+  },
+  go5() {
+    if (this.gua5 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua5 = this.gua5 + 2
+          break
+        case 2:
+          this.gua5 = this.gua5 + 3
+
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua5 = this.gua5 + 2
+          break
+        case 2:
+          this.gua5 = this.gua5 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua5 = this.gua5 + 2
+          break
+        case 2:
+          this.gua5 = this.gua5 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua5",
+        success: (rescf) => {
+          rescf ? parseInt(rescf, 10) : 0
+          storage.set({
+            key: "gua5",
+            value: this.gua5.toString()
+          })
+        }
+      })
+    }
+  },
+  go6() {
+    if (this.gua6 == 0) {
+      const yb1 = Math.floor(Math.random() * 2) + 1
+      switch (yb1) {
+        case 1:
+          this.gua6 = this.gua6 + 2
+          break
+        case 2:
+          this.gua6 = this.gua6 + 3
+
+          break
+      }
+      const yb2 = Math.floor(Math.random() * 2) + 1
+      switch (yb2) {
+        case 1:
+          this.gua6 = this.gua6 + 2
+          break
+        case 2:
+          this.gua6 = this.gua6 + 3
+
+          break
+      }
+      const yb3 = Math.floor(Math.random() * 2) + 1
+      switch (yb3) {
+        case 1:
+          this.gua6 = this.gua6 + 2
+          break
+        case 2:
+          this.gua6 = this.gua6 + 3
+
+          break
+      }
+      storage.get({
+        key: "gua6",
+        success: (resce) => {
+          resce ? parseInt(resce, 10) : 0
+          storage.set({
+            key: "gua6",
+            value: this.gua6.toString()
+          })
+        }
+      })
+    }
+  }
+}
+</script>
+
+<style>
+.demo-page {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+}
+
+.btn-group {
+  justify-content: center;
+}
+
+.ap {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  width: 30%;
+  font-size: 50px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+}
+
+.btn {
+  width: 30%;
+  height: 60px;
+  color: white;
+  font-size: 35px;
+  margin-top: 5px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+}
+
+.title {
+  font-size: 70px;
+  text-align: center;
+  color: white;
+}
+
+.c {
+  font-size: 35px;
+  color: #757575;
+}
+
+.b {
+  font-size: 50px;
+  color: #757575;
+}
+
+.name {
+  font-size: 50%;
+  color: white;
+  text-align: center;
+}
+
+.btn1 {
+  width: 30%;
+  margin-top: 0px;
+  font-size: 50px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 30px;
+}
+
+@media screen and (shape: pill-shaped) {}
+</style>
